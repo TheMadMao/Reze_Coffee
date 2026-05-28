@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(rgba(88, 147, 224, 0.322),
+            rgba(255, 248, 237, 0.137)),
+        url("Images/background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+
+    width: 100%;
+    border: solid 1px #000000;
+    background-color: #5B4B73;
+    position: relative;
+    /*background-color: #2B2B2B;*/
+    /*background-color: #3A312B;*/
+    /*background-color: #1F1F1F;¨*/
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo-image{
+    margin-left: 40px;
+    width: 90px;
+    height: 90px;
+}
+
+.logo-container{
+    color: #FFF;
+}
+
+.nav-links a{
+    list-style: none;
+    text-decoration: none;
+    color: #ffffff;
+    gap: 2rem;
+}
+
+li{
+    margin-right: 20px;
+    color: #ffffff;
+}
