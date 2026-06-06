@@ -1,7 +1,7 @@
 /*! Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Tangerine:wght@400;700&display=swap');
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -20,8 +20,9 @@ body {
 
 /*! Header styles */
 header {
+    border:#000000 solid 3px;
+
     display: flex;
-    justify-content: space-between;
     align-items: center;
 
     width: 100%;
@@ -36,49 +37,66 @@ header {
     padding: 0 2rem;
 }
 
-/** Logo and Navigation Styles */
-.logo-container {
+/*! Flexbox Layout for Header */
+
+.header-left{
     display: flex;
-    justify-content: center;
-    gap: 30rem;
+    flex: 1;
+    justify-content: flex-start;
+    border:#000000 solid 3px;
 }
 
-.logo-image{
+.header-center {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    border:#000000 solid 3px;
+}
+
+.header-right {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    border:#000000 solid 3px;
+}
+
+/** Logo and Navigation Styles */
+
+.logo-image {
     width: 90px;
     height: 90px;
 }
 
 .logo-text {
-    align-self: center;
     font-weight: 600;
     font-style: italic;
     font-family: "Tangerine", "Cormorant Garamond", serif;
     font-size: 60px;
     color: #fff;
+    text-align: center;
 }
 
 /*? Navigation Styles */
 nav {
     display: flex;
-    align-items: center;
+    justify-content: flex-end;
 }
 
-.nav-links{
-    display:flex;
-    gap:2rem;
-    list-style:none;
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
 }
 
 .nav-links a {
     text-decoration: none;
     color: #fff;
     font-size: 18px;
-    display:flex;
 }
 
 /*! Main Container Styles */
 
-.main-container{
+.main-container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -86,7 +104,7 @@ nav {
     min-height: 80vh;
 }
 
-.welcome-card{
+.welcome-card {
     width: 400px;
     padding: 30px;
     background-color: rgba(255, 255, 255, 0.45);
@@ -104,7 +122,7 @@ nav {
     padding: 20px;
 }
 
-.menu-link{
+.menu-link {
     display: inline-block;
 
     margin-top: 20px;
